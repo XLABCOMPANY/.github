@@ -2,21 +2,22 @@
 
 # XLAB
 
-**[XLAB Technology and Solutions Company Limited](https://xlabcompany.com/)** is a software company in Lam Dong, Vietnam that builds and operates its own digital products across web platforms, Android apps, and cloud phone infrastructure. As of 5 December 2026, XLAB operates three live products — Robindocs, Duo Clone, and XCloudPhone — and maintains public agent automation skills for XCloudPhone renters.
+**[XLAB Technology and Solutions Company Limited](https://xlabcompany.com/)** is a software company in Lam Dong, Vietnam that builds and operates its own digital products across web platforms, Android apps, and cloud phone infrastructure. As of 6 December 2026, XLAB operates three live products — Robindocs, Duo Clone, and XCloudPhone — and maintains public agent automation skills for XCloudPhone renters.
 
 ## Robindocs
 
-A PDF viewer, editor, and 44-tool web suite powered by XLAB's C++20 and WebAssembly `pdfcore` engine, paired with a 16-tool native Android app.
+A PDF viewer, editor, and 62-tool web suite (63 live pages including the converter hub) powered by XLAB's C++20 and WebAssembly `pdfcore` engine, paired with a 16-tool native Android app.
 
 | Page | What is on it |
 |---|---|
-| [Robindocs PDF tools site](https://robindocs.com/) | All 39 browser-side tools and 5 isolated RAM Office-to-PDF converters across 10 languages |
+| [Robindocs PDF tools site](https://robindocs.com/) | All 55 browser-side and Chrome on-device AI tools plus 7 isolated RAM Office-to-PDF converters across 10 languages |
 | [Combine PDF files online](https://robindocs.com/merge-pdf) | Reorder and join PDF documents locally in your browser tab |
 | [Shrink PDF file size](https://robindocs.com/compress-pdf) | Reduce PDF byte weight with Light, Balanced, Strong, or target-size presets |
 | [Export PDF to editable Word](https://robindocs.com/pdf-to-word) | Turn PDF pages into Word, plain text, or Markdown inside the browser |
-| [PDF conversion format index](https://robindocs.com/pdf-converter) | Directory of all browser-side and Office-to-PDF conversion paths |
+| [Export PDF to editable PPTX](https://robindocs.com/pdf-to-ppt) | Convert PDF pages into PowerPoint (.pptx) slides locally with editable text or image lock |
+| [PDF conversion format index](https://robindocs.com/pdf-converter) | Directory of all 31 browser-side and Office-to-PDF conversion paths (Word, Excel, PowerPoint, ODT, RTF, ODS, ODP) |
 | [Robindocs Android specs and downloads](https://robindocs.com/download) | Offline 16-tool Android 7.0+ app details with zero storage or camera permissions |
-| [Robindocs in Vietnamese](https://robindocs.com/vi) | Vietnamese interface for the 44-tool PDF suite |
+| [Robindocs in Vietnamese](https://robindocs.com/vi) | Vietnamese interface for the 62-tool PDF suite |
 
 Official Android app: [Robindocs on Google Play](https://play.google.com/store/apps/details?id=com.xlab.robindocs&referrer=utm_source%3Dgithub.com%26utm_medium%3Dweb%26utm_campaign%3Dorg_profile%26utm_content%3Drobindocs) (`com.xlab.robindocs`, Android 7.0+).
 
@@ -54,7 +55,7 @@ Renters can automate device workflows with `XCPAutoFlowSkill`, listed under Repo
 
 - **[XLAB GitHub hub](https://xlabcompany.github.io/)**: bilingual English and Vietnamese directory of XLAB developer portals and public repositories.
 - **[Robindocs technical docs](https://xlabcompany.github.io/robindocs/)**: `pdfcore` C++/WebAssembly architecture diagrams, RAM-only Office conversion pipeline, open-source licenses, and release changelog.
-- **[Robindocs tool manuals](https://robindocs.pages.dev/)**: step-by-step usage instructions and troubleshooting across all 44 web tools and Android.
+- **[Robindocs tool manuals](https://robindocs.pages.dev/)**: step-by-step usage instructions and troubleshooting across all 62 web tools and Android.
 - **[Duo Clone developer notes](https://xlabcompany.github.io/duoclone/)**: Android container behavior, microG licensing, chunked backup encryption, and version changelog.
 - **[Duo Clone screen manual](https://duoclone.pages.dev/)**: screen-by-screen instructions matching the app's own interface labels.
 
